@@ -12,6 +12,7 @@ depends=('python-six')
 makedepends=(
     'python-build'
     'python-installer'
+    'python-setuptools-scm'
     'python-wheel'
 )
 source=(https://files.pythonhosted.org/packages/source/p/python-dateutil/${pkgname}-${pkgver}.tar.gz)
